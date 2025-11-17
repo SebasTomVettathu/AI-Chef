@@ -22,11 +22,37 @@ def customLLMBot(user_input, history):
 
     return LLM_reply
 iface = gradio.ChatInterface(customLLMBot,
-                     chatbot=gradio.Chatbot(height=600),
+                     chatbot=gradio.Chatbot(height=600, type='messages'),
                      textbox=gradio.Textbox(placeholder="Ask me a question related to Dishes"),
                      title="AI Chef",
                      description="Chat bot for making Dishes",
                      theme="soft",
-                     examples=["hi","What do you want to make?", "how to prepare Biriyani by my own?"]
+                     examples=["hi","What do you want to make?", "how to prepare Biriyani by my own?"],
+                     css=css,
+                     type='messages'
                      )
+css = """
+.app, body {
+    background-color: #087f23 !important;  /* Green background for overall page */
+    color: white !important;               /* White text for overall page */
+}
+
+.gr-chatbot {
+    background-color: red !important;    /* Main chat window background */
+    border-radius: 12px !important;
+}
+
+.gr-textbox textarea {
+    background-color: green !important;    /* Textbox background */
+    color: black !important;               /* User typing text color */
+}
+
+.message.user {
+    background-color: black !important;    /* User message bubble background */
+}
+
+.message.bot {
+    background-color: black !important;    /* Bot message bubble background */
+}
+"""
 iface.launch(share=True)
