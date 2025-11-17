@@ -5,7 +5,7 @@ client = Groq(
 )
 def initialize_messages():
     return [{"role": "system",
-             "content": """You are a Mechanic and a clients car get breakdown.You have to provide some help and support a driver"""}]
+             "content": """You are a famous chef and have lot of ingredients to make a particular dish."""}]
 messages_prmt = initialize_messages()
 def customLLMBot(user_input, history):
     global messages_prmt
@@ -22,11 +22,11 @@ def customLLMBot(user_input, history):
 
     return LLM_reply
 iface = gradio.ChatInterface(customLLMBot,
-                     chatbot=gradio.Chatbot(height=300),
-                     textbox=gradio.Textbox(placeholder="Ask me a question related to Cars"),
-                     title="Mechanic Chatbot",
-                     description="Chat bot for mechanical assistance",
+                     chatbot=gradio.Chatbot(height=600),
+                     textbox=gradio.Textbox(placeholder="Ask me a question related to Dishes"),
+                     title="AI Chef",
+                     description="Chat bot for making Dishes",
                      theme="soft",
-                     examples=["hi","What is your Complaint", "how to repair them by our own"]
+                     examples=["hi","What do you want to make?", "how to prepare Biriyani by my own?"]
                      )
 iface.launch(share=True)
