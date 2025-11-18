@@ -32,29 +32,4 @@ iface = gr.ChatInterface(customLLMBot,
                      css=css,
                      type='messages'
                      )
-"""css = """
-.app, body {
-    background-color: #087f23 !important;  /* Green background for overall page */
-    color: white !important;               /* White text for overall page */
-}
-
-.gr-chatbot {
-    background-color: red !important;    /* Main chat window background */
-    border-radius: 12px !important;
-}
-
-.gr-textbox textarea {
-    background-color: green !important;    /* Textbox background */
-    color: black !important;               /* User typing text color */
-}
-
-.message.user {
-    background-color: black !important;    /* User message bubble background */
-}
-
-.message.bot {
-    background-color: black !important;    /* Bot message bubble background */
-}
-"""
-"""
 iface.launch(share=True)
