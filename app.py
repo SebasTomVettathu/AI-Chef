@@ -32,7 +32,7 @@ iface = gr.ChatInterface(customLLMBot,
                      css=css,
                      type='messages'
                      )
-css = """
+"""css = """
 .app, body {
     background-color: #087f23 !important;  /* Green background for overall page */
     color: white !important;               /* White text for overall page */
@@ -55,5 +55,6 @@ css = """
 .message.bot {
     background-color: black !important;    /* Bot message bubble background */
 }
+"""
 """
 iface.launch(share=True)
