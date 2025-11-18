@@ -1,4 +1,4 @@
-import gradio
+import gradio as gr
 from groq import Groq
 client = Groq(
     api_key=os.environ["sebas"],
