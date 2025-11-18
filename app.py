@@ -29,7 +29,6 @@ iface = gr.ChatInterface(customLLMBot,
                      description="Chat bot for making Dishes",
                      theme="soft",
                      examples=["hi","What do you want to make?", "how to prepare Biriyani by my own?"],
-                     css=css,
                      type='messages'
                      )
 iface.launch(share=True)
