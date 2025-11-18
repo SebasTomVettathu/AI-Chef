@@ -23,8 +23,8 @@ def customLLMBot(user_input, history):
 
     return LLM_reply
 iface = gr.ChatInterface(customLLMBot,
-                     chatbot=gradio.Chatbot(height=600, type='messages'),
-                     textbox=gradio.Textbox(placeholder="Ask me a question related to Dishes"),
+                     chatbot=gr.Chatbot(height=600, type='messages'),
+                     textbox=gr.Textbox(placeholder="Ask me a question related to Dishes"),
                      title="AI Chef",
                      description="Chat bot for making Dishes",
                      theme="soft",
