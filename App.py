@@ -1,7 +1,7 @@
 import gradio
 from groq import Groq
 client = Groq(
-    api_key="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",
+    api_key=os.environ["sebas"],
 )
 def initialize_messages():
     return [{"role": "system",
