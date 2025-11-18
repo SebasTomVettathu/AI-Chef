@@ -22,7 +22,7 @@ def customLLMBot(user_input, history):
     messages_prmt.append({"role": "assistant", "content": LLM_reply})
 
     return LLM_reply
-iface = gradio.ChatInterface(customLLMBot,
+iface = gr.ChatInterface(customLLMBot,
                      chatbot=gradio.Chatbot(height=600, type='messages'),
                      textbox=gradio.Textbox(placeholder="Ask me a question related to Dishes"),
                      title="AI Chef",
